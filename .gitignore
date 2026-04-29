@@ -36,6 +36,9 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
+# local smoke repos (nested git)
+smoke-git-agent-commit/
+
 # generated native folders
 /ios
 /android

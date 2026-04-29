@@ -1,0 +1,17 @@
+---
+description: Enforce .copilot as single source of truth
+alwaysApply: true
+---
+
+# AI Homologation Workflow
+
+- Use `.copilot` as the single source of truth for rules, skills, commands/workflows, and subagents.
+- Do not create or edit equivalent artifacts directly in `.cursor`, `.windsurf`, or `.claude` unless explicitly requested.
+- After any artifact change in `.copilot`, run:
+  - `npm run sync:ai`
+  - `npm run sync:ai:check`
+- Before closing the task, confirm synced outputs in:
+  - `.cursor`
+  - `.windsurf`
+  - `.claude`
+- If drift is detected, fix it via sync (not manual edits in destination folders).
